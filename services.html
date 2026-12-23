@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Medical Sync</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+    <nav class="navbar">
+        <div class="logo">
+            Medical Sync
+        </div>
+    
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="doctors.html">Doctors</a>
+            <a href="appointment.html">Appointment</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+    </header>
+
+    <section class="section">
+        <h2>Our Medical Services</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>🩺 General Checkup</h3>
+                <p>Regular health checkups and consultations.</p>
+            </div>
+
+            <div class="card">
+                <h3>❤️ Cardiology</h3>
+                <p>Heart health consultation and care.</p>
+            </div>
+
+            <div class="card">
+                <h3>🧠 Neurology</h3>
+                <p>Neurological consultation services.</p>
+            </div>
+
+            <div class="card">
+                <h3>💊 Pharmacy</h3>
+                <p>Medicine and prescription information.</p>
+            </div>
+
+            <div class="card">
+                <h3>🦷 Dental Care</h3>
+                <p>Dental health consultation.</p>
+            </div>
+
+            <div class="card">
+                <h3>👁 Eye Care</h3>
+                <p>Eye health and vision consultation.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Medical Sync. All Rights Reserved.</p>
+    </footer>
+    <script>
+        const currentPage = window.location.pathname
+            .split("/")
+            .pop();
+
+        document.querySelectorAll(".nav-links a").forEach(link => {
+
+            const linkPage = link.getAttribute("href");
+
+            if (linkPage === currentPage) {
+                link.classList.add("active");
+            }
+
+        });
+    </script>
+
+</body>
+
+</html>
