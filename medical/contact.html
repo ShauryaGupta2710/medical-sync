@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Medical Sync</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+    <nav class="navbar">
+        <div class="logo">
+            Medical Sync
+        </div>
+    
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="doctors.html">Doctors</a>
+            <a href="appointment.html">Appointment</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+    </header>
+
+    <section class="section contact">
+        <h2>Contact Medical Sync</h2>
+
+        <p>Email: info@medicalsync.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Address: New Delhi, India</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Medical Sync. All Rights Reserved.</p>
+    </footer>
+<script>
+    const currentPage = window.location.pathname
+        .split("/")
+        .pop();
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+
+        const linkPage = link.getAttribute("href");
+
+        if (linkPage === currentPage) {
+            link.classList.add("active");
+        }
+
+    });
+</script>
+</body>
+
+</html>
